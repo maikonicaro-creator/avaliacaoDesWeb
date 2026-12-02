@@ -13,6 +13,3 @@ usando Next.js, React, Tailwind CSS e shadcn/ui, consumindo o [MockAPI](https://
 npm install
 npm run dev
 ```
-
-## Deploy (Vercel)
-Importe o repositório na Vercel e defina a variável `NEXT_PUBLIC_API_URL` em Settings > Environment Variables.
