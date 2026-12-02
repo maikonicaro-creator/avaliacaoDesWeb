@@ -6,7 +6,9 @@ export type Casa = {
 
 export type CasaInput = Omit<Casa, "id">;
 
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "");
+const BASE_URL = (
+  process.env.NEXT_PUBLIC_API_URL ?? "https://6b10a26c1d9340df4e95d4b5.mockapi.io"
+).replace(/\/$/, "");
 const RESOURCE = "casa";
 
 async function request<T>(path = "", init?: RequestInit): Promise<T> {
